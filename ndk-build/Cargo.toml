@@ -1,0 +1,20 @@
+[package]
+name = "ndk3-build"
+version = "0.1.0"
+edition = "2024"
+description = "Utilities for building Android binaries"
+license = "MIT OR Apache-2.0"
+keywords = ["android", "ndk", "apk"]
+documentation = "https://docs.rs/cargo-apk3"
+repository = "https://github.com/tinted-software/cargo-apk3"
+
+[lib]
+name = "ndk_build"
+
+[dependencies]
+dirs = "7"
+dunce = "1"
+quick-xml = { version = "0.42", features = ["serialize"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+which = "8"

@@ -1,0 +1,28 @@
+[package]
+name = "cargo-apk3"
+version = "0.1.0"
+edition = "2024"
+description = "Helps cargo build APKs"
+license = "MIT OR Apache-2.0"
+keywords = ["android", "ndk", "apk"]
+documentation = "https://docs.rs/cargo-apk3"
+repository = "https://github.com/tinted-software/cargo-apk3"
+rust-version = "1.100"
+
+[[bin]]
+name = "cargo-apk"
+path = "src/main.rs"
+
+[lib]
+name = "cargo_apk"
+
+[dependencies]
+cargo-subcommand = "0.12"
+clap = { version = "4", features = ["derive"] }
+dunce = "1"
+env_logger = "0.11"
+log = "0.4"
+ndk3-build = { path = "../ndk-build" }
+serde = "1"
+thiserror = "2"
+toml = "1.2"
