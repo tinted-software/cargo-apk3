@@ -69,7 +69,7 @@ jobs:
       - name: Cargo apk build for target ${{ matrix.rust-target }}
         run: cargo apk build -p ndk-examples --target ${{ matrix.rust-target }} --examples
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         # Only need this for CI, unless users are interested in downloading
         # a ready-made app that does nothing but printing "hello world".
         if: ${{ matrix.rust-target == 'x86_64-linux-android' && matrix.rust-channel == 'stable' }}
@@ -106,7 +106,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         name: Download hello_world APK
         if: ${{ matrix.source_os != 'local' }}
         id: download
@@ -154,7 +154,7 @@ jobs:
           script: ./.github/workflows/android_test.sh "${{ steps.download.outputs.download-path }}"
 
       - name: Upload emulator logs
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: ${{ always() }}
         with:
           name: app-logs-${{ matrix.source_os }}
