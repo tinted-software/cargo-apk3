@@ -17,4 +17,4 @@ dunce = "1"
 quick-xml = { version = "0.43.0", features = ["serialize"] }
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
-which = "8"
+which = "8.0.7"
