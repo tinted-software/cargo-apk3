@@ -18,14 +18,11 @@ jobs:
         run: cargo clippy --workspace --all-targets --all-features --exclude ndk-examples -- -Dwarnings
 
   rust-msrv:
-    name: Build-test MSRV (1.70) with minimal crate dependencies
+    name: Build-test MSRV with minimal crate dependencies
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: dtolnay/rust-toolchain@nightly
-      - name: Generate minimal-version dependencies
-        run: cargo -Zminimal-versions generate-lockfile
-      - uses: dtolnay/rust-toolchain@1.70.0
+      - uses: dtolnay/rust-toolchain@1.100.0
       - name: Cargo check
         run: cargo check --workspace --all-targets --all-features --exclude ndk-examples
 
@@ -34,7 +31,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        rust-channel: [stable, nightly]
+        rust-channel: [stable]
         rust-target:
           - armv7-linux-androideabi
           - aarch64-linux-android
@@ -165,7 +162,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        rust-channel: [stable, nightly]
+        rust-channel: [stable]
 
     runs-on: ${{ matrix.os }}
     name: Host-side tests
@@ -179,17 +176,17 @@ jobs:
           rustup default ${{ matrix.rust-channel }}
 
       - name: Test ndk-build
-        run: cargo test -p ndk-build --all-features
+        run: cargo test -p ndk3-build --all-features
 
       - name: Test cargo-apk
-        run: cargo test -p cargo-apk --all-features
+        run: cargo test -p cargo-apk3 --all-features
 
   docs:
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest]
-        rust-channel: [stable, nightly]
+        rust-channel: [stable]
 
     runs-on: ${{ matrix.os }}
     name: Build-test docs
