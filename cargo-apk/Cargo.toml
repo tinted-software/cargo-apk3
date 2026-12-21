@@ -19,7 +19,7 @@ name = "cargo_apk"
 [dependencies]
 cargo-subcommand = "0.12"
 clap = { version = "4.6.10", features = ["derive"] }
-dunce = "1"
+dunce = "1.0.5"
 env_logger = "0.11.13"
 log = "0.4.35"
 ndk3-build = { path = "../ndk-build", version = "0.1.0" }
