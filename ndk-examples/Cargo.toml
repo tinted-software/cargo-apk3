@@ -11,7 +11,7 @@ log = "0.4.35"
 ndk = { version = "0.9", features = ["api-level-23"] }
 ndk-context = "0.1.1"
 android_logger = "0.15.1"
-android-activity = { version = "0.6.1", features = ["native-activity"] }
+android-activity = { version = "0.6.2", features = ["native-activity"] }
 
 [[example]]
 name = "hello_world"
