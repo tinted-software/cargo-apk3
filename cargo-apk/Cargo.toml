@@ -25,4 +25,4 @@ log = "0.4.35"
 ndk3-build = { path = "../ndk-build", version = "0.1.0" }
 serde = "1.0.230"
 thiserror = "2"
-toml = "1.2"
+toml = "1.2.3"
