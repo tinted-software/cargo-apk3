@@ -2,7 +2,7 @@
 
 [![Actions Status](https://github.com/tinted-software/cargo-apk3/actions/workflows/rust.yml/badge.svg)](https://github.com/tinted-software/cargo-apk3/actions)
 [![Latest version](https://img.shields.io/crates/v/cargo-apk3.svg?logo=rust)](https://crates.io/crates/cargo-apk3)
-[![MSRV](https://img.shields.io/badge/rustc-1.70.0+-ab6000.svg)](https://blog.rust-lang.org/2023/06/01/Rust-1.70.0.html)
+[![MSRV](https://img.shields.io/badge/rustc-1.100.0+-ab6000.svg)](https://blog.rust-lang.org/2023/06/01/Rust-1.100.0.html)
 [![Documentation](https://docs.rs/cargo-apk3/badge.svg)](https://docs.rs/cargo-apk3)
 [![Lines of code](https://tokei.rs/b1/github/tinted-software/cargo-apk3)](https://github.com/tinted-software/cargo-apk3)
 ![MIT](https://img.shields.io/badge/License-MIT-green.svg)
