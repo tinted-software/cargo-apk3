@@ -13,7 +13,7 @@ name = "ndk_build"
 
 [dependencies]
 dirs = "7"
-dunce = "1"
+dunce = "1.0.5"
 quick-xml = { version = "0.43.0", features = ["serialize"] }
 serde = { version = "1.0.230", features = ["derive"] }
 thiserror = "2"
